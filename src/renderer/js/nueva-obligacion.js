@@ -3,6 +3,15 @@ let tiposObligacion = [];
 
 document.addEventListener('DOMContentLoaded', async () => {
     await app.iniciarShell('nueva-obligacion');
+    // Validación del código
+    document.getElementById('codigo').addEventListener('input', (e) => {
+        e.target.value = e.target.value.replace(/[^0-9]/g, '');
+    });
+
+    // Validación del título
+    document.getElementById('titulo').addEventListener('input', (e) => {
+        e.target.value = e.target.value.replace(/[^A-Za-zÁÉÍÓÚáéíóúÑñÜü ]/g, '');
+    });
 
     const params = new URLSearchParams(window.location.search);
     idObligacion = params.get('id');

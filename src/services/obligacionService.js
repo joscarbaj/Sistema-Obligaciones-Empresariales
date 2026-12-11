@@ -164,6 +164,13 @@ function validar(datos) {
     if (!datos.titulo || !datos.titulo.trim()) {
         throw new Error('El título es obligatorio.');
     }
+        if (!/^[0-9]+$/.test(datos.codigo)) {
+        throw new Error('El código solo puede contener números.');
+    }
+
+    if (!/^[A-Za-zÁÉÍÓÚáéíóúÑñÜü ]+$/.test(datos.titulo)) {
+        throw new Error('El título solo puede contener letras.');
+    }
 
     if (!datos.fecha_vencimiento) {
         throw new Error('La fecha de vencimiento es obligatoria.');

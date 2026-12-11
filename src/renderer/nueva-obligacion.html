@@ -112,23 +112,7 @@
                                 <label class="form-label" for="codigo">
                                     Código *
                                 </label>
-                                <input class="input" id="codigo" maxlength="40" required>
-                            </div>
-
-                            <div class="form-group">
-                                <label class="form-label" for="titulo">
-                                    Título *
-                                </label>
-                                <input class="input" id="titulo" maxlength="200" required>
-                            </div>
-
-                            <div class="form-group full">
-                                <label class="form-label" for="descripcion">
-                                    Descripción
-                                </label>
-                                <textarea
-                                    class="textarea"
-                                    id="descripcion"
+ <input class="input" id="codigo" type="text" inputmode="numeric" pattern="[0-9]+" maxlength="40" required>
                                     maxlength="1000"
                                 ></textarea>
                             </div>
@@ -185,7 +169,21 @@
                                     <option value="MEDIA" selected>Media</option>
                                     <option value="ALTA">Alta</option>
                                     <option value="CRITICA">Crítica</option>
-                                </select>
+                                       <input class="input" id="codigo" maxlengt<input class="input"
+       id="codigo"<input class="input" id="codigo" type="text" inputmode="numeric" pattern="[0-9]+" maxlength="40" required>       type="text"
+       inputmode="numeric"
+       pattern="[0-9]+"
+       maxlength="40"
+       oninput="this.value = this.value.replace(/[^0-9]/g, '')"
+       <input class="input"
+<input class="input" id="titulo" type="text" pattern="[A-Za-zÁÉÍÓÚáéíóúÑñÜü ]+" maxlength="200" required>
+       pattern="[A-Za-zÁÉÍÓÚáéíóúÑñÜü ]+"
+       maxlength="200"
+       oninput="this.value = this.value.replace(/[^A-Za-zÁÉÍÓÚáéíóúÑñÜü ]/g, '')"
+       title="Ingrese solamente letras y espacios"
+       required>
+       required>h="40" required>
+                           </select>
                             </div>
 
                             <div class="form-group">

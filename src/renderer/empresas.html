@@ -141,7 +141,7 @@
                     <div class="form-grid">
                         <div class="form-group">
                             <label class="form-label" for="codigo">Código *</label>
-                            <input class="input" id="codigo" maxlength="20" required>
+                        <input class="input" id="codigo" inputmode="numeric" pattern="[0-9]+" maxlength="20" required>
                         </div>
 
                         <div class="form-group">
@@ -158,17 +158,17 @@
 
                         <div class="form-group">
                             <label class="form-label" for="rtn">RTN</label>
-                            <input class="input" id="rtn" maxlength="30">
+                         <input class="input" id="rtn" inputmode="numeric" pattern="[0-9]{14}" maxlength="14">
                         </div>
 
                         <div class="form-group">
                             <label class="form-label" for="rubro">Rubro</label>
-                            <input class="input" id="rubro" maxlength="200">
+     <input class="input" id="rubro" pattern="[A-Za-zÁÉÍÓÚáéíóúÑñÜü ]+" maxlength="200">
                         </div>
 
                         <div class="form-group">
                             <label class="form-label" for="telefono">Teléfono</label>
-                            <input class="input" id="telefono" maxlength="50">
+                     <input class="input" id="telefono" type="tel" inputmode="numeric" pattern="[0-9]+" maxlength="15">
                         </div>
 
                         <div class="form-group">

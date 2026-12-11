@@ -2,6 +2,20 @@ let empresas = [];
 
 document.addEventListener('DOMContentLoaded', async () => {
     await app.iniciarShell('empresas');
+        // Campos que solamente aceptan números
+    ['codigo', 'rtn', 'telefono'].forEach((id) => {
+        document.getElementById(id).addEventListener('input', (e) => {
+            e.target.value = e.target.value.replace(/[^0-9]/g, '');
+        });
+    });
+
+    // Campos que solamente aceptan letras
+    document.getElementById('rubro').addEventListener('input', (e) => {
+        e.target.value = e.target.value.replace(
+            /[^A-Za-zÁÉÍÓÚáéíóúÑñÜü ]/g, ''
+        );
+    });
+
 
     document.getElementById('btnNuevaEmpresa')
         .addEventListener('click', abrirNueva);
